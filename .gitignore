@@ -17,3 +17,5 @@ summary.txt
 *.png
 *.jpg
 *.jpeg
+start-claude.bat
+litellm_config.yaml
